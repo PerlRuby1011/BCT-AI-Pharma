@@ -2,8 +2,9 @@
 
 Reference implementation of the blockchain–AI pharmaceutical supply chain
 system of the BCCA 2026 conference paper, and the records cited by the IEEE
-Access article *When the Metric Cannot See the Model* (Access-2026-50542),
-mapped in the section
+Access article *When the Metric Cannot See the Model* (accepted 26 Nov 2026;
+DOI [10.1109/ACCESS.2026.3758821](https://doi.org/10.1109/ACCESS.2026.3758821);
+manuscript IDs Access-2026-50542 and Access-2026-58754), mapped in the section
 [Records for the IEEE Access methods article](#records-for-the-ieee-access-methods-article-revision).
 The archived evidence package is version DOI
 [10.5281/zenodo.24097169](https://doi.org/10.5281/zenodo.24097169)
