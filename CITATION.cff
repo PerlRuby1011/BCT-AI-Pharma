@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or its records, please cite the IEEE Access article below."
+title: "BCT-AI-Pharma"
+type: software
+authors:
+  - family-names: Balakrishnan
+    given-names: Muthumanickam
+    orcid: "https://orcid.org/0009-0000-8585-9225"
+  - family-names: Venkadeshbabu
+    given-names: T.
+    orcid: "https://orcid.org/0009-0003-4665-8561"
+version: "1.1.0"
+doi: 10.5281/zenodo.24097169
+date-released: 2026-11-10
+license: MIT
+repository-code: "https://github.com/PerlRuby1011/BCT-AI-Pharma"
+preferred-citation:
+  type: article
+  title: "When the Metric Cannot See the Model: Structural Decoupling in Simulation-Based Evaluation of Blockchain–AI Supply Chain Systems"
+  authors:
+    - family-names: Balakrishnan
+      given-names: Muthumanickam
+      orcid: "https://orcid.org/0009-0000-8585-9225"
+    - family-names: Venkadeshbabu
+      given-names: T.
+      orcid: "https://orcid.org/0009-0003-4665-8561"
+  journal: "IEEE Access"
+  volume: 14
+  year: 2026
+  doi: 10.1109/ACCESS.2026.3758821
+  url: "https://ieeexplore.ieee.org/document/11816638"
