@@ -179,6 +179,16 @@ model-free steps, steps that run saved models, and steps that retrain.
 (10.5281/zenodo.21987358) is the original-submission snapshot. It does not
 contain the repair records, the factorial or the post-review analyses.
 
+## Prototype computation-time benchmark (December 2026)
+
+`experiments/timing/` times two operations of the prototype on synthetic data
+from the coherent-lifecycle generator: computing a product's Trust Score
+(median 0.03 ms) and tracing a recalled batch to every organization that held
+it (median 0.13–0.16 ms with an index; 13–20 ms by full scan of a 230,000-event
+ledger). These are in-memory computation times only; they exclude network
+communication and AI model inference, and they are not part of the results
+reported in either paper. See `experiments/timing/README.md`.
+
 ## Working notes kept in the repository root
 
 `FIX_PROMPT_*.md` and `DEBUG_PROMPT_*.md` are the authors' working
